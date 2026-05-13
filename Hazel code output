@@ -1,0 +1,11 @@
+output "Customer name: ", name
+
+output "Bathrooms: ", bathrooms, 
+       "  Bathroom cost: $", (bathrooms * BATH_RATE)
+
+output "Other rooms: ", otherRooms, 
+       "  Other room cost: $", (otherRooms * ROOM_RATE)
+
+output "Total service charge: $", charge
+
+output "Program complete."
